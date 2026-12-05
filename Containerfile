@@ -2,7 +2,7 @@
 #
 # SPDX-License-Identifier: CC0-1.0
 
-FROM cgr.dev/chainguard/glibc-dynamic:latest-dev@sha256:aeb7aad55c12941a500ed0019fe2d635ba2734b4fbc44238f7d7d0d343a1eee6
+FROM cgr.dev/chainguard/glibc-dynamic:latest-dev@sha256:338ee938307b392a42491a6b40f8c18aa792f1fc076ac2df11332d6cb459e9ac
 ARG TARGETOS TARGETARCH
 ARG DIRPATH=""
 
