@@ -17,7 +17,7 @@ jobs:
     secrets: inherit
     permissions:
       contents: write
-    uses: itiquette/.github/.github/workflows/version-bump-changelog.yml@main
+    uses: itiquette/.github/.github/workflows/version-bump-changelog.yml@ce37cab0b00c6ddb0e6a1ec0a8e3de28df1dea34 # main
 
   release:
     needs: [version-bump]
